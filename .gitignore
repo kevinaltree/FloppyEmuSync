@@ -1,0 +1,16 @@
+# Built app
+/build/
+
+# Your disk images are personal content, not part of the project.
+# (The script's default Disk Library folder is ./library.)
+/library/
+*.dsk
+*.image
+*.img
+*.2mg
+*.po
+*.do
+*.hfv
+*.dc42
+
+.DS_Store
