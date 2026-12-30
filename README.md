@@ -11,6 +11,18 @@
 
 ---
 
+> [!CAUTION]
+> **Every sync erases the SD card.** Before copying, Floppy Emu Sync completely
+> erases the card named `FLOPPY_EMU` and then writes it again from your Disk
+> Library. **Anything on the card that isn't in your Disk Library is lost.**
+> Back up the card first if it holds anything you want to keep.
+>
+> **No warranty.** This software is provided "as is", with no warranty of any
+> kind, express or implied, including any implied warranty of merchantability,
+> fitness for a particular purpose or non-infringement. You use it at your own
+> risk. The authors are not liable for any lost data, damaged cards or other
+> harm that results from using it. See the [LICENSE](LICENSE) for the full terms.
+
 ## Why this exists
 
 [Floppy Emu](https://www.bigmessowires.com/floppy-emu/) by Big Mess o' Wires is a floppy and hard disk emulator for vintage Apple computers (compact Macs, the Mac II family, the Apple II and IIgs, the Lisa). You put disk image files (`.dsk`, `.image`, `.2mg`, `.po` and so on) on a FAT32 SD card, plug the card into the emulator, and the old machine sees real floppies and hard disks.
